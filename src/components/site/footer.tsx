@@ -1,7 +1,8 @@
 "use client";
 
-import { Linkedin } from "lucide-react";
+import { Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
+import { company, legalPages } from "@/content/company";
 
 const logoUrl = "/assets/appcraft-lockup-transparent.png";
 
@@ -13,6 +14,9 @@ const links = [
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
+
+const footerLinkClass =
+  "inline-flex min-h-11 items-center rounded-full px-3 outline-none transition-colors hover:text-ink focus-visible:ring-2 focus-visible:ring-accent-blue-bright focus-visible:ring-offset-2 focus-visible:ring-offset-background active:bg-foreground/10";
 
 export function Footer() {
   return (
@@ -32,6 +36,22 @@ export function Footer() {
           AppCraft Technology is a digital solutions company based in New Delhi since 2013,
           focused on product engineering.
         </p>
+        <address className="flex flex-col items-center text-sm not-italic text-ink-dim sm:flex-row sm:flex-wrap sm:justify-center">
+          <span className="flex min-h-11 items-center px-3">
+            <span className="text-balance">
+              <MapPin className="mr-2 inline-block size-4 align-[-0.2em] text-accent-blue" aria-hidden />
+              {company.address}
+            </span>
+          </span>
+          <a href={company.phoneHref} className={`${footerLinkClass} gap-2`}>
+            <Phone className="size-4 shrink-0 text-accent-blue" aria-hidden />
+            {company.phone}
+          </a>
+          <a href={company.emailHref} className={`${footerLinkClass} gap-2`}>
+            <Mail className="size-4 shrink-0 text-accent-blue" aria-hidden />
+            {company.email}
+          </a>
+        </address>
       </div>
 
       <div className="mx-auto mt-8 max-w-7xl px-5 sm:px-8">
@@ -44,18 +64,26 @@ export function Footer() {
           className="order-1 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 lg:order-2"
         >
           {links.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className="inline-flex min-h-11 items-center rounded-full px-3 outline-none transition-colors hover:text-ink focus-visible:ring-2 focus-visible:ring-accent-blue-bright focus-visible:ring-offset-2 focus-visible:ring-offset-background active:bg-foreground/10"
-            >
+            <Link key={l.href} href={l.href} className={footerLinkClass}>
               {l.label}
             </Link>
           ))}
         </nav>
-        <p className="order-2 max-w-md text-balance lg:order-1 lg:max-w-none">
-          © 2026 AppCraft Technology. All rights reserved.
-        </p>
+        <div className="order-2 flex flex-col items-center gap-1 lg:order-1 lg:items-start">
+          <p className="max-w-md text-balance lg:max-w-none">
+            © 2026 AppCraft Technology. All rights reserved.
+          </p>
+          <nav
+            aria-label="Legal"
+            className="-mx-3 flex flex-wrap items-center justify-center lg:justify-start"
+          >
+            {legalPages.map((l) => (
+              <Link key={l.href} href={l.href} className={footerLinkClass}>
+                {l.label}
+              </Link>
+            ))}
+          </nav>
+        </div>
         <div className="order-3 flex items-center gap-3">
           <a
             href="https://www.linkedin.com/company/appcraft-technology"
