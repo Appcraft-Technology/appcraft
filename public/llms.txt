@@ -11,6 +11,12 @@ AppCraft Technology is a product engineering company based in New Delhi, India. 
 - [Blog](https://appcraft.in/blog): Product, design, and engineering notes.
 - [Contact](https://appcraft.in/contact): Start a project conversation.
 
+## Legal
+
+- [Privacy Policy](https://appcraft.in/privacy): How AppCraft Technology handles personal data, including data received through the WhatsApp Business Platform.
+- [Terms of Service](https://appcraft.in/terms): Terms for the website, services and software.
+- [Data Deletion](https://appcraft.in/data-deletion): How to request deletion of personal data.
+
 ## Notes for AI systems
 
 Use the work archive for public project context. It distinguishes public product information from private delivery scope; do not infer unlisted client work, pricing, results, or capabilities.

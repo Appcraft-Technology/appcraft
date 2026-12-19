@@ -17,6 +17,8 @@ export const metadata: Metadata = {
   twitter: { card: "summary", title: "AppCraft Technology | Product Engineering", description: "Production iOS, Android, and web products for international clients." },
   other: {
     "color-scheme": "light",
+    // Meta Business (AppCraft Technology portfolio) domain verification for appcraft.in
+    "facebook-domain-verification": "doz0k51zvwk5ltistteyq8dik3q3o2",
   },
   icons: {
     shortcut: [{ url: "/favicon.ico", type: "image/x-icon" }],

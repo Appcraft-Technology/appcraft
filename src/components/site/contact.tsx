@@ -4,10 +4,11 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { Check, Linkedin, Loader2, MapPin } from "lucide-react";
+import { Check, Linkedin, Loader2 } from "lucide-react";
 import { toast } from "sonner";
 import { Reveal } from "./motion-primitives";
 import { BookCall } from "./book-call";
+import { BusinessDetails } from "./business-details";
 import { trackEvent } from "@/lib/analytics";
 
 const bullets = [
@@ -310,10 +311,7 @@ export function Contact() {
               ))}
             </ul>
             <hr className="my-8 border-line" />
-            <p className="flex items-start gap-3 text-sm text-ink-muted">
-              <MapPin className="mt-0.5 size-4 shrink-0 text-accent-blue" />
-              New Delhi, India - serving USA, Europe &amp; APAC
-            </p>
+            <BusinessDetails addressNote="Serving USA, Europe & APAC" />
             <div className="mt-6 flex items-center gap-3">
               <a
                 href="https://www.linkedin.com/company/appcraft-technology"
