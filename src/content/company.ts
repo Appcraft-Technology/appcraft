@@ -6,8 +6,8 @@
  */
 export const company = {
   name: "AppCraft Technology",
-  address: "Mohan Garden, Uttam Nagar, New Delhi, Delhi 110059, India",
-  phone: "+91 78274 78080",
+  address: "Uttam Nagar, New Delhi, Delhi 110059, India",
+  phone: "+91 78 27 47 80 80",
   phoneHref: "tel:+917827478080",
   email: "hello@appcraft.in",
   emailHref: "mailto:hello@appcraft.in",

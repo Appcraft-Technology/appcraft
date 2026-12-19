@@ -14,15 +14,19 @@ const organizationSchema = {
       description: "Product engineering company building iOS, Android, and web products.",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Mohan Garden, Uttam Nagar",
+        streetAddress: "Uttam Nagar",
         addressLocality: "New Delhi",
         addressRegion: "Delhi",
         postalCode: "110059",
         addressCountry: "IN",
       },
-      telephone: company.phone,
+      telephone: company.phoneHref.replace("tel:", ""),
       email: company.email,
-      sameAs: ["https://www.linkedin.com/company/appcraft-technology", "https://x.com/appcraft_tweets"],
+      sameAs: [
+        "https://www.linkedin.com/company/appcraft-technology",
+        "https://x.com/appcraft_tweets",
+        "https://www.facebook.com/appcrafttechnology",
+      ],
     },
     {
       "@type": "WebSite",
